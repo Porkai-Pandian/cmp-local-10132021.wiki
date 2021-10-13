@@ -166,11 +166,11 @@ This first run experience needs to be completed by the person who will be an adm
 
 ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/AddEveryone.png) 
 
-  . Select Share <br/>
-  . Enter in 'Everyone except external users'<br/>
-  . Change permissions to Edit<br/>
-  . Unselect send email<br/>
-  . Press share<br/>
+- Select Share <br/>
+- Enter in 'Everyone except external users'<br/>
+- Change permissions to Edit<br/>
+- Unselect send email<br/>
+- Press share<br/>
   
 
  <br/>
