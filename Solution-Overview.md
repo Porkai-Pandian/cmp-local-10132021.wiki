@@ -5,9 +5,9 @@
 3.	The app installation process will create a SharePoint site “ChampionManagementPlatform” and SharePoint list (Members List ) in this site to store all users who are nominated to be a champion. Two additional lists(“Events List” and “Events Track Details”) are created to track the events and points. A local administrator is responsible for maintaining this SharePoint list. This person can be the individual who manages the Champion program for the organization or his/her delegate.
 4.	The app provides an easy interface for approved employees (Champions) to showcase their Focus area, preview, collaborate and even add their colleagues as new champions.
 5.	There are 3 major components in Champion Management Platform. 
-..a.	Champion management
-..b.	Leaderboard 
-..c.	Digital badging
+> *  Champion management
+> *  Leaderboard 
+> *  Digital badging
 6.	The Champions will be earning points for hosting events, writing Blogs, moderating Office hours etc., Leaderboard ranks all the champions based on their points globally, regionally, and even by focus area.
 7.	Point accumulation , ranking logic, Event details are configurable by the Admin based on the organization  needs. <br/>
 
