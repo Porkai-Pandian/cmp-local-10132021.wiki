@@ -29,7 +29,7 @@ In our Champions program, Admin is a Champion by default.  The Champion view is 
 ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/Leaderboard.png)      
 
 
-#### An Admin / Champion can do the following: 
+An Admin / Champion can do the following: 
 
 1.	Access Champion Leaderboard
 ..a.	To view their current points total.
