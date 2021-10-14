@@ -29,7 +29,7 @@ Below improvements released,
 Below improvements released,
 
 - 'Member List' is now created right under 'ChampionManagementPlatform' site. This was created in the root site in version 1.1
-- 'Manage Approvals' functionality is added to the App. The Admins can now see additional feature in the home page 'Manage Approvals'. This screen can be used by the admins to Approve/Reject the champion nominations easily.
+- 'Manage Approvals' functionality is added to the App. The Admins can now see this additional feature in the home page. This screen can be used by the admins to Approve/Reject the champion nominations easily.
 
 ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/ManageApprovalsIcon.png) 
 
