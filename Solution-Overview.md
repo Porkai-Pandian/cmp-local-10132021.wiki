@@ -32,13 +32,14 @@ In our Champions program, Admin is a Champion by default.  The Champion view is 
 An Admin / Champion can do the following: 
 
 1.	Access Champion Leaderboard
-..a.	To view their current points total.
-..b.	To view their Global rank and how they rank against others globally.
-..c.	Access their dashboard with list of events they have supported.
-..d.	Add and submit upcoming events to earn points associated with it.  Example, hosting office hours can earn 10 points, whereas writing a blog can earn 5 points. 
+- To view their current points total.
+- To view their Global rank and how they rank against others globally.
+- Access their dashboard with list of events they have supported.
+- Add and submit upcoming events to earn points associated with it.  Example, hosting office hours can earn 10 points, whereas writing a blog can earn 5 points. 
 2.	 Nominate and approve an employee to be a champion (Add members ) 
-..a.	An Admin can add employee as a Champion.
-..b.	Where as an existing Champion can nominate their peers. Admin will review and approve the nomination.
+- An Admin can add employee as a Champion.
+- Where as an existing Champion can nominate their peers. 
+- Admin will review and approve the nomination.
 3.	Earn a digital badge that can be displayed as an overlay on their profile image. *Refer to Digital Badge section. 
 
 ### Employee view
