@@ -11,7 +11,7 @@
 6.	The Champions will be earning points for hosting events, writing Blogs, moderating Office hours etc., Leaderboard ranks all the champions based on their points globally, regionally, and even by focus area.
 7.	Point accumulation , ranking logic, Event details are configurable by the Admin based on the organization  needs. <br/>
 
- ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/tree/main/Images/QuickGuide.png)
+ ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/QuickGuide.png)
 
 ### Champion Leaderboard
 
@@ -26,7 +26,7 @@ Roles can be categorized as:
 In our Champions program, Admin is a Champion by default.  The Champion view is to enable Administrator or Champions to identify all the members of the Champions program. 
 <br/>
 
-![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/tree/main/Images/Leaderboard.png)      
+![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/Leaderboard.png)      
 
 
 #### An Admin / Champion can do the following: 
@@ -48,15 +48,15 @@ Leader board encourages the employees to get connected to the Champions in their
 3.	Employee can also “Become a Champion” by submitting their information.
  <br/>
 
- ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/tree/main/Images/EmpView.png)     
+ ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/EmpView.png)     
      
 ### Add Members 
 Admin and current Champions of the program can nominate(***Add Members***) peers as Champions. Additional responsibility falls on the admin to maintain the Champions SharePoint list. *The approval process stays with the Admin only.*
 
 The Admin can approve/Reject the champion nominations using Manage Approvals screen. 
 
-### Digital Badge ![Champion logo](https://github.com/Porkai-Pandian/cmp-local-10132021/tree/main/Images/Champion_small.png)
+### Digital Badge ![Champion logo](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/Champion_small.png)
 Digital Badge is intended to allow Microsoft 365 Champions to apply a ‘Champion’ badge on their profile image. It provides an easy and seamless process to share the recognition as a champion with the team.
  <br/>
 
-![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/tree/main/Images/Digitalbadge.png) 
+![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/Digitalbadge.png) 
