@@ -1,6 +1,6 @@
 Ensure the administrator who will install the app has access to following:
 
-SharePoint Admin role 
+#### SharePoint Admin role 
 - Permission to load application package into SharePoint Online
 - Permission to approve API requests in SharePoint Online
 - Ability to create a site in SharePoint Online
