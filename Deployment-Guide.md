@@ -29,7 +29,7 @@ If desired the administrator can configure the installation location including t
 1.	Update the ***"src/webparts/XXXXX/config/siteconfig.json"*** configuration file. Changing the values in the JSON file will customize the SharePoint list location and/or schema when it is created during deployment.
  <br/>
 
-![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/Siteconfig1.png)     
+![Quick Start Guide](../Images/Siteconfig1.png)     
 
 ```
 · inclusionPath (SharePoint inclusion path - e.g. sites or teams)
@@ -42,9 +42,9 @@ If desired the administrator can configure the installation location including t
 ```
 <br/>
 
- ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/EventsListConfig.png) 
+ ![Quick Start Guide](../Images/EventsListConfig.png) 
 <br/>
- ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/Siteconfig3.png) 
+ ![Quick Start Guide](../Images/Siteconfig3.png) 
 
 2.	Create the SharePoint App Package. This package will be used to deploy the application in SharePoint and Microsoft Teams. Run the below commands :
 
@@ -72,64 +72,64 @@ Continuing below steps you can take the cmp.sppkg file from the ***cmp.sppkg*** 
 1.	Open SharePoint and sign in using the administrator account. Click on the "dots" icon in the top left corner of the banner.
  <br/>
 
- ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/banner.png) 
+ ![Quick Start Guide](../Images/banner.png) 
  <br/>
 2.	Select Admin from the menu that appears.
  <br/>
 
- ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/Admin_menu.png) 
+ ![Quick Start Guide](../Images/Admin_menu.png) 
  <br/>
 3.	Select SharePoint from the menu that appears. You may need to click "... Show all" for the SharePoint entry to appear.
   <br/>
 
- ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/Admin_menu2.png) 
+ ![Quick Start Guide](../Images/Admin_menu2.png) 
  <br/>
 4.	You will be directed to the SharePoint admin center.
   <br/>
 
- ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/Admin_menu3.png) 
+ ![Quick Start Guide](../Images/Admin_menu3.png) 
  <br/>
 5.	Click on "More features" menu item. Locate the Apps section and click the ***Open*** button.
   <br/>
 
- ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/Admin_menu4.png)
+ ![Quick Start Guide](../Images/Admin_menu4.png)
  <br/> 
 6.	Click the ***App Catalog*** link.
   <br/>
 
- ![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/AppCatalog.png) 
+ ![Quick Start Guide](../Images/AppCatalog.png) 
  <br/>
 *If you do not see an app catalog available, use the instructions <a href='https://docs.microsoft.com/en-us/sharepoint/use-app-catalog#step-1-create-the-app-catalog-site-collection' target="_blank">here</a> to create a new app catalog before continuing.*
 
 7.	Click the ***Distribute apps for SharePoint*** link.
   <br/>
 
-![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/AppCatalog2.png) 
+![Quick Start Guide](../Images/AppCatalog2.png) 
 <br/>
 8.	Click the ***New*** menu item
   <br/>
 
-![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/AppCatalog3.png) 
+![Quick Start Guide](../Images/AppCatalog3.png) 
 <br/>
 9.	Click the ***Choose Files*** button, select the ***cmp.sppkg*** file you downloaded or created earlier, and click on ***OK***
  <br/>
 
-![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/AppCatalog4.png) 
+![Quick Start Guide](../Images/AppCatalog4.png) 
 <br/>
 10.	A confirmation dialog is displayed. Ensure the checkbox for "Make this solution available to all sites in the organization" is chosen and click ***Deploy***.
   <br/>
 
-![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/Deploy.png) 
+![Quick Start Guide](../Images/Upgrade2.0-2.png) 
 <br/>
 11.	Return to the ***SharePoint admin center***. Under expand the ***Advanced*** menu in the left navigation and select ***API access***. Select and approve all pending requests associated with ***championmanagement***
   <br/>
 
-![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/APIAccess.png) 
+![Quick Start Guide](../Images/APIAccess.png) 
 <br/>
 12.	Return to app list in the App Catalog and select the ***championmanagement*** app. Select the Files tab in the ribbon and click the ***Sync to Teams*** button.
   <br/>
 
-![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/SyncToTeams.png) 
+![Quick Start Guide](../Images/SyncToTeams.png) 
 <br/>
 
 ### First Run Experience:Add ***Champion Management Platform*** Tab in Teams
@@ -143,13 +143,13 @@ This first run experience needs to be completed by the person who will be an adm
 
   <br/>
 
-![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/AddTab_ChampionAdd.png) 
+![Quick Start Guide](../Images/AddTab_ChampionAdd.png) 
 
 2. Click 'Add' to create the ***'Champion Management Platform'*** tab to your Teams (Alternately you can also just load the app as a personal app in the left rail here too).
-3. The landing page for an Admin will have access to the *Champion Leaderboard, Digital Badge* application, and the SharePoint lists(*Champions, Events,Event track Details*), as well as Manage Approvals.
+3. The landing page for an Admin will have access to the *Champion Leaderboard, Digital Badge, Enable Tournament of Teams* and the SharePoint lists (*Champions, Events,Event track Details, Digital Badges*), as well as Manage Approvals.
   <br/>
 
-![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/AddTab_Teams.png) 
+![Quick Start Guide](../Images/AddTab_Teams.png) 
 4. Grant Permissions to users:
 
 · Navigate to the URL for the Champion Management Platform site as the administrator. 
@@ -164,7 +164,7 @@ This first run experience needs to be completed by the person who will be an adm
  
 <br/>
 
-![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/AddEveryone.png) 
+![Quick Start Guide](../Images/AddEveryone.png) 
 
 - Select Share <br/>
 - Enter in 'Everyone except external users'<br/>
@@ -175,14 +175,20 @@ This first run experience needs to be completed by the person who will be an adm
 
  <br/>
 
-![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/sitePerms.png) 
+![Quick Start Guide](../Images/sitePerms.png) 
 
 ### Teams Personal App:
 
 CLbHomeWebPart.manifest.json is updated with a new entry, TeamsPersonalApp  
 
-![Quick Start Guide](https://github.com/Porkai-Pandian/cmp-local-10132021/blob/main/Images/teamspersonalapp.png) 
+![Quick Start Guide](../Images/teamspersonalapp.png) 
 
 ### Completed Install
 Once you have performed the above steps, the deployment of the Champion Management Platform is now complete. If an admin was deploying this on behalf of the manager of the Champion Management Platform please have the admin add the
 Champion Management Platform manager as a champion and change their role in the Memberlist from ***Champion*** to ***Manager*** so they will have access to the other parts of the platform.
+
+### Enable Tournament of Teams
+
+Click on "Enable Tournament of Teams" on CMP home page to enable the Tournament of Teams. Refer to "Tournament of Teams" section for additional details.
+
+![Quick Start Guide](../Images/EnableTournaments.png) 
